@@ -1,2 +1,2 @@
-FROM alpine:3.12
+FROM alpine:3.24
 CMD ["sh", "-c", "echo ornek1-demo"]
