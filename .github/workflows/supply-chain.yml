@@ -66,7 +66,7 @@ jobs:
           context: .
           push: true
           tags: ${{ env.IMAGE }}:${{ github.sha }}
-      - uses: sigstore/cosign-installer@v3.8.2
+      - uses: sigstore/cosign-installer@v4.1.4
       - name: Sign image digest with GitHub OIDC
         env:
           DIGEST: ${{ steps.build.outputs.digest }}
